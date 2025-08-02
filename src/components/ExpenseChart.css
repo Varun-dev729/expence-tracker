@@ -1,0 +1,15 @@
+.chart-container {
+  background-color: #ffffffdd;
+  padding: 1rem;
+  margin: 1.5rem auto;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 600px;
+}
+
+.chart-container h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1rem;
+}
