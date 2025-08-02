@@ -1,0 +1,54 @@
+
+
+
+
+.app-container {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(to right, #c6ffdd, #fbd786, #f7797d);
+  min-height: 100vh;
+
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #ffecd2, #fcb69f);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #2e2e2e;
+  margin-bottom: 20px;
+}
+
+/* Optional background image overlay */
+body::before {
+  content: "";
+  background: url("https://www.transparenttextures.com/patterns/cream-paper.png");
+  opacity: 0.08;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  position: fixed;
+  z-index: -1;
+}

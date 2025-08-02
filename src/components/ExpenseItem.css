@@ -1,0 +1,36 @@
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e3f2fd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.expense-info h3 {
+  margin: 0;
+  color: #0d47a1;
+}
+
+.expense-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.expense-meta {
+  text-align: right;
+}
+
+.expense-amount {
+  color: #e53935;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.expense-date {
+  font-size: 0.85rem;
+  color: #666;
+}
